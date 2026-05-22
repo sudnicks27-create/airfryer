@@ -1,4 +1,5 @@
-  os.system("clear")
+
+os.system("clear")
 def run_timer(food_item, actual_time, goal_time):
     time_elapsed = 0
     status = "undercooked"
